@@ -391,3 +391,7 @@ false-alarm) flaky-test bug found and fixed in the same session.
 For legal, hands-on security education only. Do not use any technique
 learned here against systems you don't own or have explicit written
 permission to test.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
