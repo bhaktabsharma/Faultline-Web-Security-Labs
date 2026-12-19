@@ -27,7 +27,7 @@ target apps, one exploit at a time.
 ## Quick start
 
 ```bash
-cd web-hacking-labs
+cd Faultline-Web-Security-Labs
 npm install
 npm start        # or: npm run dev — both do the same thing
 ```
@@ -161,7 +161,7 @@ faking a difference.
 <br>
 
 ```
-web-hacking-labs/
+Faultline-Web-Security-Labs/
 ├── server.js                    Express entrypoint, mounts every route module
 ├── routes/
 │   ├── vuln-common.js           Session store, fake filesystem, fake internal services, page shell, flag system
