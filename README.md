@@ -392,6 +392,16 @@ For legal, hands-on security education only. Do not use any technique
 learned here against systems you don't own or have explicit written
 permission to test.
 
+### ☕ Support This Project
+
+If you find this project useful, consider supporting its development. Support is optional and helps maintain the project and create more free open-source cybersecurity and developer tools.
+
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://www.buymeacoffee.com/bhaktabsharma)
+
+[Buy me a coffee](https://www.buymeacoffee.com/bhaktabsharma)
+
+[![GitHub Sponsors](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/bhaktabsharma)
+
 ## License
 
 MIT. See [LICENSE](LICENSE).

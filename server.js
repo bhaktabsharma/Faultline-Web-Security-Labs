@@ -13,6 +13,7 @@ const { difficultyGuard } = require("./src/middleware/difficulty-guard");
 
 const app = express();
 const PORT = process.env.PORT || 3000;
+const HOST = process.env.HOST || "127.0.0.1";
 
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
@@ -49,8 +50,8 @@ app.use(resetAndValidate.router);
 
 app.use(express.static(path.join(__dirname, "public")));
 
-const server = app.listen(PORT, () => {
-  console.log(`\nWeb Hacking Labs running at http://localhost:${PORT}`);
+const server = app.listen(PORT, HOST, () => {
+  console.log(`\nWeb Hacking Labs running at http://${HOST}:${PORT}`);
   console.log(`Intentionally vulnerable — sandbox / localhost use only.\n`);
 });
 api.attachWebSocketServer(server);
